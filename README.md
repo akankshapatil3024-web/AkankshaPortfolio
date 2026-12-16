@@ -95,7 +95,7 @@ This portfolio represents my academic journey, technical skills, projects, achie
 ---
 ## 🌐 Explore My Portfolio
 
-🚀 **Visit my live portfolio:** [Akanksha A – Personal Portfolio](https://YOUR-NETLIFY-LINK)
+🚀 **Visit my live portfolio:** https://akanksha-personalportfolio.netlify.app/
 
 Discover my projects, skills, achievements, experience, and learning journey.
 
