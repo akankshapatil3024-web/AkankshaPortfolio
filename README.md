@@ -88,7 +88,9 @@ This portfolio represents my academic journey, technical skills, projects, achie
 
 ## 🌐 Connect With Me
 
-- 💼 LinkedIn: [Akanksha A](https://www.linkedin.com/in/akanksha-patil-2b414a386/)
+- 💼 LinkedIn: [Akanksha A](www.linkedin.com/in/
+akanksha-a-2b414a386
+)
 - 💻 GitHub: [akankshapatil3024-web](https://github.com/akankshapatil3024-web)
 - 📧 Email: [akankshapatil3024@gmail.com](mailto:akankshapatil3024@gmail.com)
 
